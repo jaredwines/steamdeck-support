@@ -196,6 +196,12 @@ connection succeeds. Keep the original session open while testing.
 
 ### Persistent Codex access
 
+The planned AI-assisted administration command is `ssh steamdeck-codex` from
+each designated client. That dedicated alias is deferred and unprovisioned;
+do not attempt it or use a personal access method as an AI fallback. The
+existing direct support commands above remain available to their authorized
+owner. Any future Codex setup requires separate approval and verification.
+
 Give a persistent Codex environment a dedicated SSH key, rather than sharing a
 person's private key. Store the private key only in protected credential
 storage; authorize its public key for `deck` with a clear comment such as

@@ -10,7 +10,11 @@
 - Do not use the retired path `/home/deck/Documents/codex-steamdeck-support`.
 - This project supports a Steam Deck running SteamOS.
 - Read `runbooks/index.md` before performing support work.
-- The expected SSH target is `deck@192.168.1.67`; treat it as expected, not guaranteed.
+- The expected target for existing direct support access is
+  `deck@192.168.1.67`; treat it as expected, not guaranteed. AI-assisted remote
+  administration uses `ssh steamdeck-codex` only after that dedicated alias is
+  separately authorized, provisioned, and verified; it is currently deferred
+  and unprovisioned.
 - Keep detailed support procedures in `runbooks/`; do not duplicate them here.
 
 ## Required workflow
