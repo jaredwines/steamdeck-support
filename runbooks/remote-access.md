@@ -196,7 +196,7 @@ connection succeeds. Keep the original session open while testing.
 
 ### Persistent Codex access
 
-The planned AI-assisted administration command is `ssh steamdeck-codex` from
+The planned AI-assisted administration command is `ssh codex-steamdeck` from
 each designated client. That dedicated alias is deferred and unprovisioned;
 do not attempt it or use a personal access method as an AI fallback. The
 existing direct support commands above remain available to their authorized
