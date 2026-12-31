@@ -1,5 +1,8 @@
 # Steam Deck Support
 
+
+> **Deprecated as a current operating authority (2026-12-31).** Current Steam Deck procedures are maintained in [Home Infrastructure Support (HIS)](https://github.com/jaredwines/home-infrastructure-support/tree/main/devices/steam-deck). This repository is retained as historical migration provenance and is pending archival. The procedure transfer did not connect to or verify the Steam Deck. Text below describes the source repository and does not override HIS.
+
 This repository stores verified, reusable guidance for supporting a Steam Deck
 running SteamOS, plus backed-up Steam artwork. Start with the
 [runbook index](runbooks/index.md) before support work.
@@ -27,7 +30,7 @@ mention; use **SS** afterward only when the abbreviation improves clarity.
   its local output before sharing it. The companion sanitizer redacts common
   patterns and the summary tool reports coverage without collected values.
 
-## Supported scope
+## Historical SS scope at source revision
 
 SS currently covers remote access, temporary sudo authorization, GitHub SSH
 access, full-system restore planning, safe diagnostics, common SteamOS issue
