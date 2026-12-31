@@ -2,6 +2,8 @@
 
 ## Project context
 
+**Deprecation:** Current Steam Deck support authority is HIS at [`devices/steam-deck/`](https://github.com/jaredwines/home-infrastructure-support/tree/main/devices/steam-deck). This repository is retained as historical provenance pending archive; do not use its procedures as current operating guidance. No Steam Deck connection or device verification occurred during the transfer.
+
 - These instructions apply to this directory and all files beneath it.
 - The canonical project root is `/home/deck/steamdeck-support`.
 - Steam Deck Support (SS) is the name of this repository and its canonical
@@ -9,7 +11,7 @@
   the abbreviation improves clarity.
 - Do not use the retired path `/home/deck/Documents/codex-steamdeck-support`.
 - This project supports a Steam Deck running SteamOS.
-- Read `runbooks/index.md` before performing support work.
+- Do not perform Steam Deck support work from this repository; use the HIS device instructions and runbook index. Keep any remaining changes limited to repository provenance, deprecation, or archival.
 - The expected target for existing direct support access is
   `deck@192.168.1.67`; treat it as expected, not guaranteed. AI-assisted remote
   administration uses `ssh codex-steamdeck` only after that dedicated alias is
@@ -48,5 +50,5 @@
 - Report commands run, files changed, checks performed, and unresolved risks.
 - After significant system work, confirm that Gaming Mode operates normally.
 - Update the applicable runbook when a verified support procedure changes.
-- Update SS documentation only with verified, reusable support knowledge.
+- Do not add new current operating procedures here; current support documentation belongs in HIS.
 - Keep this file concise and free of secrets and duplicated tutorials.
